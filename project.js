@@ -1,8 +1,8 @@
 // Update this file before submitting the website. All fields are public.
 window.PROJECT = {
-  id: '', // Official project ID (not yet confirmed)
+  id: 'Sp-14 Green', // Official project ID (not yet confirmed)
   color: '', // Official project color, if assigned
-  organization: '', // e.g. project-id-name (your real GitHub Organization username)
+  organization: 'Course: 4850-02 2026 Fall', // e.g. project-id-name (your real GitHub Organization username)
   source: '', // e.g. https://github.com/project-id-name/chess-game
   video: '', // Public narrated final presentation video URL
   completeTeam: false,
