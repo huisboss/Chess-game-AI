@@ -1,14 +1,15 @@
-// Update this file before submitting the website. All fields are public.
 window.PROJECT = {
-  id: 'Sp-14 Green', // Official project ID (not yet confirmed)
+  id: '', // Official project ID (not yet confirmed)
   color: '', // Official project color, if assigned
-  organization: 'Course: 4850-02 2026 Fall', // e.g. project-id-name (your real GitHub Organization username)
+  organization: '', // e.g. project-id-name (your real GitHub Organization username)
   source: '', // e.g. https://github.com/project-id-name/chess-game
   video: '', // Public narrated final presentation video URL
-  completeTeam: false,
+  completeTeam: true,
   members: [
-    { name: 'Zhenyu Hu', role: 'UI / UX Development', photo: '' }
-    // Add other members: { name: 'Full Name', role: 'Role', photo: 'assets/full-name.jpg' },
+    { name: 'Zhenyu Hu', role: 'UI / UX Development', photo: '' },
+    { name: 'Liam Tolentino', role: 'Team Member', photo: '' },
+    { name: 'Diego Mandujano', role: 'Team Member', photo: '' },
+    { name: 'Bodie Reed', role: 'Team Member', photo: '' }
   ],
   documents: [
     { name: 'Project Plan', acronym: 'PP', file: '', note: 'Required project PDF' },
