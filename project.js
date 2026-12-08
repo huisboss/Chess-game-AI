@@ -1,8 +1,8 @@
 // Update this file before submitting the website. All fields are public.
 window.PROJECT = {
-  id: '', // Official project ID (not yet confirmed)
-  color: '', // Official project color, if assigned
-  organization: 'super-ai-chess-game', // Confirmed website repository naming convention
+  id: 'SP-14', // Official project ID (not yet confirmed)
+  color: 'Green', // Official project color, if assigned
+  organization: 'Chess game with AI', // Confirmed website repository naming convention
   source: 'https://github.com/ComradeRayGun/Senior-Project-Chess',
   video: 'https://www.youtube.com/watch?v=p4KL-fvpHns',
   bot: 'https://lichess.org/@/BlindnessSoup',
