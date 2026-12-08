@@ -6,7 +6,7 @@ window.PROJECT = {
   video: '', // Public narrated final presentation video URL
   completeTeam: true,
   members: [
-    { name: 'Zhenyu Hu', role: 'UI / UX Development', photo: '' },
+    { name: 'Zhenyu Hu', role: 'Team Member', photo: '' },
     { name: 'Liam Tolentino', role: 'Team Member', photo: '' },
     { name: 'Diego Mandujano', role: 'Team Member', photo: '' },
     { name: 'Bodie Reed', role: 'Team Member', photo: '' }
