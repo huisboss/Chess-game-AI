@@ -14,7 +14,7 @@ window.PROJECT = {
     { name: 'Bodie Reed', role: 'Team Member' }
   ],
   documents: [
-    { name: 'Project PDF', file: 'https://go.fliplink.me/view/C5B1CAD1-E13B-49FD-BBA2-A99E6A355D20' }
+    { name: 'Final Report', file: 'https://go.fliplink.me/view/C5B1CAD1-E13B-49FD-BBA2-A99E6A355D20' }
   ]
 };
 
